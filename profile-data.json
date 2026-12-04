@@ -9,14 +9,14 @@
   "languages": {
     "Java": 4773575,
     "Lua": 30775,
-    "JavaScript": 2502647,
+    "JavaScript": 2514138,
     "PowerShell": 1201,
-    "Python": 4271525,
-    "TypeScript": 1123625,
+    "Python": 4334649,
+    "TypeScript": 1148771,
     "HTML": 689663,
     "CSS": 44739
   },
-  "total": 566,
+  "total": 570,
   "days": [
     {
       "date": "2025-11-30",
@@ -1860,8 +1860,13 @@
     },
     {
       "date": "2026-12-03",
-      "level": 1,
-      "count": 4
+      "level": 2,
+      "count": 8
+    },
+    {
+      "date": "2026-12-04",
+      "level": 0,
+      "count": 0
     }
   ],
   "source": "https://github.com/qaqms"

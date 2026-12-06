@@ -1,6 +1,6 @@
 {
   "user": "qaqms",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "joined": "2024-07-24",
   "publicRepos": 13,
   "sourceRepos": 5,
@@ -9,50 +9,15 @@
   "languages": {
     "Java": 4773575,
     "Lua": 30775,
-    "JavaScript": 2514138,
+    "JavaScript": 2520022,
     "PowerShell": 1201,
-    "Python": 4334649,
-    "TypeScript": 1148771,
+    "Python": 4339968,
+    "TypeScript": 1175620,
     "HTML": 689663,
     "CSS": 44739
   },
-  "total": 573,
+  "total": 581,
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "level": 0,
@@ -1866,10 +1831,15 @@
     {
       "date": "2026-12-04",
       "level": 1,
-      "count": 4
+      "count": 5
     },
     {
       "date": "2026-12-05",
+      "level": 2,
+      "count": 7
+    },
+    {
+      "date": "2026-12-06",
       "level": 0,
       "count": 0
     }

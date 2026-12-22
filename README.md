@@ -22,18 +22,18 @@
 ## Skills &amp; technologies
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-python-dark.svg" /><img height="23" src="./assets/tag-python-light.svg" alt="Python" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-typescript-dark.svg" /><img height="23" src="./assets/tag-typescript-light.svg" alt="TypeScript" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-javascript-dark.svg" /><img height="23" src="./assets/tag-javascript-light.svg" alt="JavaScript" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-react-dark.svg" /><img height="23" src="./assets/tag-react-light.svg" alt="React" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-threejs-dark.svg" /><img height="23" src="./assets/tag-threejs-light.svg" alt="Three.js" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-sqlite-dark.svg" /><img height="23" src="./assets/tag-sqlite-light.svg" alt="SQLite" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-java-dark.svg" /><img height="23" src="./assets/tag-java-light.svg" alt="Java" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-blender-dark.svg" /><img height="23" src="./assets/tag-blender-light.svg" alt="Blender" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-pytest-dark.svg" /><img height="23" src="./assets/tag-pytest-light.svg" alt="pytest" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-ruff-dark.svg" /><img height="23" src="./assets/tag-ruff-light.svg" alt="Ruff" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-github-actions-dark.svg" /><img height="23" src="./assets/tag-github-actions-light.svg" alt="GitHub Actions" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-git-dark.svg" /><img height="23" src="./assets/tag-git-light.svg" alt="Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-python-dark.svg" /><img height="23" src="./assets/skill-python-light.svg" alt="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-typescript-dark.svg" /><img height="23" src="./assets/skill-typescript-light.svg" alt="TypeScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-javascript-dark.svg" /><img height="23" src="./assets/skill-javascript-light.svg" alt="JavaScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-react-dark.svg" /><img height="23" src="./assets/skill-react-light.svg" alt="React" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-threejs-dark.svg" /><img height="23" src="./assets/skill-threejs-light.svg" alt="Three.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-sqlite-dark.svg" /><img height="23" src="./assets/skill-sqlite-light.svg" alt="SQLite" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-java-dark.svg" /><img height="23" src="./assets/skill-java-light.svg" alt="Java" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-blender-dark.svg" /><img height="23" src="./assets/skill-blender-light.svg" alt="Blender" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-pytest-dark.svg" /><img height="23" src="./assets/skill-pytest-light.svg" alt="pytest" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-ruff-dark.svg" /><img height="23" src="./assets/skill-ruff-light.svg" alt="Ruff" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-github-actions-dark.svg" /><img height="23" src="./assets/skill-github-actions-light.svg" alt="GitHub Actions" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-git-dark.svg" /><img height="23" src="./assets/skill-git-light.svg" alt="Git" /></picture>
 </p>
 
 ## Contribution snake

@@ -11,11 +11,11 @@
 
 ## Featured projects
 
-<a href="https://github.com/qaqms/n.e.k.o_plugin_forever_companion"><picture><source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/companion-mobile-dark.webp" /><source media="(max-width: 650px)" srcset="./assets/companion-mobile-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/companion-dark.webp" /><img width="832" src="./assets/companion-light.webp" alt="Forever Companion: Persistent Memory &amp; Affective State Engine. #1 in category." /></picture></a>
+<a href="https://github.com/qaqms/n.e.k.o_plugin_forever_companion"><picture><source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/project-companion-mobile-dark.webp" /><source media="(max-width: 650px)" srcset="./assets/project-companion-mobile-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-companion-dark.webp" /><img width="832" src="./assets/project-companion-light.webp" alt="Forever Companion: Persistent Memory &amp; Affective State Engine. #1 in category." /></picture></a>
 
-<a href="https://github.com/qaqms/n.e.k.o_plugin_sticker_manager"><picture><source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/sticker-mobile-dark.webp" /><source media="(max-width: 650px)" srcset="./assets/sticker-mobile-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/sticker-dark.webp" /><img width="832" src="./assets/sticker-light.webp" alt="Sticker Manager: Multimodal Action Selection." /></picture></a>
+<a href="https://github.com/qaqms/n.e.k.o_plugin_sticker_manager"><picture><source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/project-sticker-mobile-dark.webp" /><source media="(max-width: 650px)" srcset="./assets/project-sticker-mobile-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-sticker-dark.webp" /><img width="832" src="./assets/project-sticker-light.webp" alt="Sticker Manager: Multimodal Action Selection." /></picture></a>
 
-<a href="https://github.com/qaqms/n.e.k.o_plugin_love_with_you"><picture><source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/love-mobile-dark.webp" /><source media="(max-width: 650px)" srcset="./assets/love-mobile-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/love-dark.webp" /><img width="832" src="./assets/love-light.webp" alt="Love With You (Beta): Relationship Dynamics &amp; Embodied Simulation." /></picture></a>
+<a href="https://github.com/qaqms/n.e.k.o_plugin_love_with_you"><picture><source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/project-love-mobile-dark.webp" /><source media="(max-width: 650px)" srcset="./assets/project-love-mobile-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-love-dark.webp" /><img width="832" src="./assets/project-love-light.webp" alt="Love With You (Beta): Relationship Dynamics &amp; Embodied Simulation." /></picture></a>
 
 <sub>2,400+ automated tests across the three projects</sub>
 
@@ -38,6 +38,6 @@
 
 ## Contribution snake
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" /><img width="832" src="./assets/snake-light.svg" alt="A pink snake crossing the last 26 weeks of contributions" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" /><img width="832" src="./assets/contributions-light.svg" alt="A pink snake crossing the last 26 weeks of contributions" /></picture>
 
 <sub>Last 26 weeks, refreshed daily</sub>

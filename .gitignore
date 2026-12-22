@@ -6,7 +6,6 @@ contributions-live.html
 tools/calendar-snapshot.json
 preview-*.jpg
 preview-*.png
-assets/snake-*.svg
 tools/snake-entry.ts
 tools/build-snake.mjs
 panel-evidence.tsx

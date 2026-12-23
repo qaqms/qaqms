@@ -5,11 +5,11 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 const USER = 'qaqms', WEEKS = 26, DAY = 86400000;
-const W = 832, PITCH = 30, LEFT = 41, TOP = 50, SPEED = 210, BODY = 170, SIZE = [0, 11, 15, 19, 22];
+const W = 832, PITCH = 30, LEFT = 41, TOP = 50, SPEED = 160, BODY = 120, SIZE = [0, 11, 15, 19, 22];
 const H = TOP + 6 * PITCH + 34;
 const THEMES = {
-  dark: { panel: '#2a1a1b', rule: '#4a3230', text: '#a98d82', dot: '#4d3533', food: ['', '#8a4028', '#c25d2f', '#ee8b42', '#ffc27a'], snake: '#f6a9a0', shine: '#ffd3cb', cheek: '#e8736f', eye: '#2a1a1b' },
-  light: { panel: '#fcf0e8', rule: '#efdccd', text: '#8d6f62', dot: '#e6cfc0', food: ['', '#f6c39d', '#ee9a5f', '#d96b32', '#a83c1a'], snake: '#e58b86', shine: '#f7bdb6', cheek: '#c9504f', eye: '#37231c' },
+  dark: { panel: '#2a1a1b', rule: '#4a3230', text: '#a98d82', dot: '#4d3533', food: ['', '#8a4028', '#c25d2f', '#ee8b42', '#ffc27a'], snake: '#f6a9a0' },
+  light: { panel: '#fcf0e8', rule: '#efdccd', text: '#8d6f62', dot: '#e6cfc0', food: ['', '#f6c39d', '#ee9a5f', '#d96b32', '#a83c1a'], snake: '#e58b86' },
 };
 const f = n => String(+n.toFixed(2));
 
@@ -91,22 +91,14 @@ function render(days, c) {
     css += `@keyframes f${id}{0%,${pct(Math.max(0, e - 16))}{transform:scale(1)}${pct(e + 2)},${f(end + (100 - end) * 0.55)}%{transform:scale(0)}100%{transform:scale(1)}}`;
   }
 
-  // 身体是同一条线叠出来的：外层长而细，内层短而粗，尾巴自然收尖
-  let body = '';
-  const layers = 14, layer = (cls, len, width, colour, lead) => {
-    css += `@keyframes ${cls}{0%{stroke-dashoffset:${f(len)}}${f(end)}%,100%{stroke-dashoffset:${f(len - total)}}}`;
-    return `<use href="#r" class="a" stroke="${colour}" stroke-width="${f(width)}" stroke-dasharray="${f(len)} ${f(total * 2)}" style="animation-name:${cls}"${lead}/>`;
-  };
-  for (let i = 0; i < layers; i++) { const t = i / (layers - 1); body += layer(`b${i}`, BODY * (1 - t * 0.62), 5 + 11 * Math.sin(t * Math.PI / 2), c.snake, ''); }
-  body += layer('s', BODY * 0.55, 3, c.shine, ' opacity=".6"');
-  css += `@keyframes h{0%{offset-distance:0%}${f(end)}%,100%{offset-distance:100%}}@keyframes t{0%,78%,100%{transform:scaleX(0)}84%,94%{transform:scaleX(1)}}@keyframes k{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}`;
-  const eye = y => `<g class="k" style="transform-origin:4px ${y}px"><circle cx="4" cy="${y}" r="2.7" fill="${c.eye}"/><circle cx="4.9" cy="${y - 0.9}" r=".95" fill="#fff"/></g>`;
-  const head = `<g class="a" style="offset-path:path('${d}');animation-name:h"><path class="t" d="M10 0h7m0 0l4-2.600m-4 2.600l4 2.600" fill="none" stroke="${c.cheek}" stroke-width="1.600" stroke-linecap="round"/><rect x="-11" y="-11" width="25" height="22" rx="10.500" fill="${c.snake}"/>${eye(-5.4)}${eye(5.4)}<ellipse cx="-1.600" cy="-7.600" rx="2.300" ry="1.400" fill="${c.cheek}" opacity=".55"/><ellipse cx="-1.600" cy="7.600" rx="2.300" ry="1.400" fill="${c.cheek}" opacity=".55"/></g>`;
+  // 蛇就是一条粗细一致的圆头线
+  css += `@keyframes b{0%{stroke-dashoffset:${BODY}}${f(end)}%,100%{stroke-dashoffset:${f(BODY - total)}}}`;
+  const snake = `<path class="a s" d="${d}" fill="none" stroke="${c.snake}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${BODY} ${f(total * 2)}" style="animation-name:b"/>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Contributions over the last ${WEEKS} weeks">
-<style>text{font:600 12px "Segoe UI",system-ui,sans-serif;fill:${c.text}}.a{animation:${seconds}s linear infinite}.t{transform-origin:10px 0;animation:t 2.2s ease-in-out infinite}.k{animation:k 3.4s linear infinite}${css}@media(prefers-reduced-motion:reduce){.a,.t,.k{animation:none}.s{display:none}}</style>
-<defs><path id="r" d="${d}"/><clipPath id="p"><rect width="${W}" height="${H}" rx="14"/></clipPath></defs>
-<g clip-path="url(#p)"><rect width="${W}" height="${H}" fill="${c.panel}"/>${months}<path d="${dots}" stroke="${c.dot}" stroke-width="5" stroke-linecap="round"/>${meals}<g class="s"><g fill="none" stroke-linecap="round" stroke-linejoin="round">${body}</g>${head}</g></g><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="13.5" fill="none" stroke="${c.rule}"/></svg>\n`;
+<style>text{font:600 12px "Segoe UI",system-ui,sans-serif;fill:${c.text}}.a{animation:${seconds}s linear infinite}${css}@media(prefers-reduced-motion:reduce){.a{animation:none}.s{display:none}}</style>
+<defs><clipPath id="p"><rect width="${W}" height="${H}" rx="14"/></clipPath></defs>
+<g clip-path="url(#p)"><rect width="${W}" height="${H}" fill="${c.panel}"/>${months}<path d="${dots}" stroke="${c.dot}" stroke-width="5" stroke-linecap="round"/>${meals}${snake}</g><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="13.5" fill="none" stroke="${c.rule}"/></svg>\n`;
 }
 
 const days = (await loadDays()).sort((a, b) => a.date.localeCompare(b.date));
